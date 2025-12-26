@@ -20,9 +20,9 @@ export function Navbar() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-2">
             <div className="w-9 h-9 rounded-lg bg-gradient-hero flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">S</span>
+              <span className="text-primary-foreground font-bold text-lg">C</span>
             </div>
-            <span className="text-xl font-bold text-foreground">Sauti</span>
+            <span className="text-xl font-bold text-foreground">Constituency pulse</span>
           </a>
 
           {/* Desktop Nav */}
