@@ -170,7 +170,7 @@ export function AIChatInterface() {
           </Button>
         </div>
         <p className="text-xs text-muted-foreground mt-2 text-center">
-          Your feedback is anonymous and helps improve governance in your constituency
+          Your feedback is anonymous and helps improve governance in your constituency. Thank you for contributing!
         </p>
       </div>
     </div>
