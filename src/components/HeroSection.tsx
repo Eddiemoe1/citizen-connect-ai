@@ -37,7 +37,7 @@ export function HeroSection() {
             <span className="text-accent">Actionable Governance</span>
           </h1>
 
-          {/* Subheadline */}
+          {/* Sub-headline */}
           <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mb-10 animate-fade-up animation-delay-200">
             Connect leaders with their communities through AI-powered feedback collection 
             and analysis. Make data-driven decisions for constituency development that 

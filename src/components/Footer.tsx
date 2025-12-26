@@ -18,7 +18,7 @@ export function Footer() {
               for data-driven governance.
             </p>
             <div className="flex gap-3">
-              {[Twitter, Facebook, Linkedin].map((Icon, index) => (
+              {[].map((Icon, index) => (
                 <a
                   key={index}
                   href="#"
