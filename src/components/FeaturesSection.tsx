@@ -92,8 +92,8 @@ export function FeaturesSection() {
                 Integrated with Platforms Citizens Already Use
               </h3>
               <p className="text-primary-foreground/80 text-lg mb-6">
-                No app downloads needed. Citizens can share feedback through WhatsApp, 
-                X (Twitter) hashtags, SMS, USSD codes, or our web portal.
+                No app downloads needed. Citizens can share feedback through 
+                X hashtags, SMS, USSD codes, or our web portal.
               </p>
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
                 {[

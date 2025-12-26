@@ -9,9 +9,9 @@ export function Footer() {
           <div className="md:col-span-1">
             <a href="/" className="flex items-center gap-2 mb-4">
               <div className="w-9 h-9 rounded-lg bg-primary-foreground flex items-center justify-center">
-                <span className="text-foreground font-bold text-lg">S</span>
+                <span className="text-foreground font-bold text-lg">C</span>
               </div>
-              <span className="text-xl font-bold">Sauti</span>
+              <span className="text-xl font-bold">Constituency Pulse</span>
             </a>
             <p className="text-primary-foreground/60 text-sm mb-6">
               AI-powered civic engagement platform connecting citizens with leaders 
@@ -68,7 +68,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-6 text-sm text-primary-foreground/60">
             <a href="mailto:info@sauti.gov" className="flex items-center gap-2 hover:text-primary-foreground transition-colors">
               <Mail className="w-4 h-4" />
-              info@sauti.gov
+              info@constituencypulse.gov
             </a>
             <a href="tel:+254700000000" className="flex items-center gap-2 hover:text-primary-foreground transition-colors">
               <Phone className="w-4 h-4" />
@@ -76,7 +76,7 @@ export function Footer() {
             </a>
           </div>
           <p className="text-sm text-primary-foreground/40">
-            © 2024 Sauti. All rights reserved.
+            © 2026 Constituency Pulse. All rights reserved.
           </p>
         </div>
       </div>
