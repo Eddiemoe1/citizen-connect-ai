@@ -97,9 +97,8 @@ export function FeaturesSection() {
               </p>
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
                 {[
-                  { icon: Twitter, label: "X/Twitter" },
+                  { icon: Twitter, label: "X" },
                   { icon: Smartphone, label: "USSD/SMS" },
-                  { icon: Globe, label: "Web Portal" },
                   { icon: Zap, label: "STK Push" },
                 ].map((item) => (
                   <div key={item.label} className="flex items-center gap-2 bg-primary-foreground/10 backdrop-blur-sm rounded-full px-4 py-2">
