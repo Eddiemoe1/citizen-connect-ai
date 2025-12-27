@@ -50,7 +50,6 @@ export function AccessibilitySection() {
                   </div>
                 ))}
               </div>
-
               <Button variant="default" size="lg">
                 Learn About Accessibility
                 <ArrowRight className="w-4 h-4" />
