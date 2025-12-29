@@ -148,4 +148,5 @@ export function LeaderDashboard() {
       </div>
     </section>
   );
-}
+}export default LeaderDashboard;
+
