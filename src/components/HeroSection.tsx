@@ -46,13 +46,17 @@ export function HeroSection() {
 
           {/* CTAs */}
           <div className="flex flex-wrap gap-4 mb-16 animate-fade-up animation-delay-300">
-            <Button variant="hero" size="xl">
-              Get Started Free
-              <ArrowRight className="w-5 h-5" />
+            <Button variant="hero" size="xl" asChild>
+              <a href="/signup">
+                Get Started Free
+                <ArrowRight className="w-5 h-5" />
+              </a>
             </Button>
-            <Button variant="hero-outline" size="xl">
-              <Play className="w-5 h-5" />
-              Watch Demo
+            <Button variant="hero-outline" size="xl" asChild>
+              <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer">
+                <Play className="w-5 h-5" />
+                Watch Demo
+              </a>
             </Button>
           </div>
 
