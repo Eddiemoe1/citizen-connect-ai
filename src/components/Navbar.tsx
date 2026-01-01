@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Navbar() {
@@ -18,12 +19,12 @@ export function Navbar() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2">
+          <Link to="/" className="flex items-center gap-2">
             <div className="w-9 h-9 rounded-lg bg-gradient-hero flex items-center justify-center">
               <span className="text-primary-foreground font-bold text-lg">C</span>
             </div>
-            <span className="text-xl font-bold text-foreground">Constituency pulse</span>
-          </a>
+            <span className="text-xl font-bold text-foreground">Constituency Pulse</span>
+          </Link>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8">
@@ -41,11 +42,11 @@ export function Navbar() {
           {/* CTAs */}
           <div className="hidden md:flex items-center gap-3">
             <ThemeToggle />
-            <Button variant="ghost" size="sm">
-              Sign In
+            <Button variant="ghost" size="sm" asChild>
+              <Link to="/signin">Sign In</Link>
             </Button>
-            <Button variant="default" size="sm">
-              Get Started
+            <Button variant="default" size="sm" asChild>
+              <Link to="/signup">Get Started</Link>
             </Button>
           </div>
 
@@ -76,11 +77,11 @@ export function Navbar() {
                 </a>
               ))}
               <div className="flex flex-col gap-2 pt-4 border-t border-border">
-                <Button variant="ghost" className="justify-start">
-                  Sign In
+                <Button variant="ghost" className="justify-start" asChild>
+                  <Link to="/signin">Sign In</Link>
                 </Button>
-                <Button variant="default">
-                  Get Started
+                <Button variant="default" asChild>
+                  <Link to="/signup">Get Started</Link>
                 </Button>
               </div>
             </div>

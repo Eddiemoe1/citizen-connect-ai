@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export function CTASection() {
   return (
@@ -21,12 +22,16 @@ export function CTASection() {
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 mb-12">
-            <Button variant="hero" size="xl">
-              Start Free Trial
-              <ArrowRight className="w-5 h-5" />
+            <Button variant="hero" size="xl" asChild>
+              <Link to="/signup">
+                Start Free Trial
+                <ArrowRight className="w-5 h-5" />
+              </Link>
             </Button>
-            <Button variant="hero-outline" size="xl">
-              Schedule Demo
+            <Button variant="hero-outline" size="xl" asChild>
+              <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer">
+                Schedule Demo
+              </a>
             </Button>
           </div>
 
