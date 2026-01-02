@@ -73,7 +73,7 @@ export function Footer() {
             </a>
             <a href="tel:+254700000000" className="flex items-center gap-2 hover:text-foreground transition-colors">
               <Phone className="w-4 h-4" />
-              +254 700 000 000
+              +254 790650233
             </a>
           </div>
           <p className="text-sm text-muted-foreground">

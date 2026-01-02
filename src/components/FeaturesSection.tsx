@@ -92,13 +92,14 @@ export function FeaturesSection() {
                 Integrated with Platforms Citizens Already Use
               </h3>
               <p className="text-primary-foreground/80 text-lg mb-6">
-                No app downloads needed. Citizens can share feedback through 
-                X hashtags, SMS, USSD codes, or our web portal.
+                No app downloads needed. Citizens can share feedback through WhatsApp, 
+                X (Twitter) hashtags, SMS, USSD codes, or our web portal.
               </p>
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
                 {[
-                  { icon: Twitter, label: "X" },
+                  { icon: Twitter, label: "X/Twitter" },
                   { icon: Smartphone, label: "USSD/SMS" },
+                  { icon: Globe, label: "Web Portal" },
                   { icon: Zap, label: "STK Push" },
                 ].map((item) => (
                   <div key={item.label} className="flex items-center gap-2 bg-primary-foreground/10 backdrop-blur-sm rounded-full px-4 py-2">
