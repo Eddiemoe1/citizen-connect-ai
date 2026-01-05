@@ -20,7 +20,7 @@ export function AIChatInterface() {
     {
       id: "1",
       role: "assistant",
-      content: "Hello! I'm Sauti, your AI civic assistant. I'm here to collect your feedback, concerns, and suggestions about your community. You can type your message or use voice input. How can I help you today?",
+      content: "Hello! I'm constituency pulse, your AI civic assistant. I'm here to collect your feedback, concerns, and suggestions about your community. You can type your message or use voice input. How can I help you today?",
       timestamp: new Date(),
     },
   ]);
