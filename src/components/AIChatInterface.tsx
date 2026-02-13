@@ -69,6 +69,7 @@ export function AIChatInterface() {
     // Voice recognition would be implemented with actual backend
   };
 
+  
   return (
     <div className="flex flex-col h-[500px] w-full max-w-2xl mx-auto bg-card rounded-2xl shadow-elevated border border-border overflow-hidden">
       {/* Header */}
