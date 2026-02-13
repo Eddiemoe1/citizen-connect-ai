@@ -77,7 +77,7 @@ export function AIChatInterface() {
           <Bot className="w-5 h-5 text-primary-foreground" />
         </div>
         <div>
-          <h3 className="font-bold text-primary-foreground">Sauti AI</h3>
+          <h3 className="font-bold text-primary-foreground">Constituency Pulse</h3>
           <p className="text-sm text-primary-foreground/70">Your Civic Voice Assistant</p>
         </div>
         <div className="ml-auto flex items-center gap-2">
