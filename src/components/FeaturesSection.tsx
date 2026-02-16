@@ -125,15 +125,3 @@ export function FeaturesSection() {
     </section>
   );
 }
-
-
-
-
-
-
-
-
-
-
-
-
